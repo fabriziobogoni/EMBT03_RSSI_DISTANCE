@@ -1,5 +1,5 @@
 #include <ArduinoBLE.h>
-#define PRINT_DEBUG
+//#define PRINT_DEBUG
 // --- Parametri di Calibrazione ---
 const int measuredPower = -30;      // RSSI misurato a 1 metro
 const float environmentalFactor = 2.5; // Esponente di attenuazione (2-4)
@@ -96,7 +96,7 @@ void loop() {
       Serial.print(rssiArray[2]);
       Serial.print(","); 
       Serial.print(rssiArray[3]);
-      
+     /*
       Serial.print(","); 
       Serial.print(filteredRSSI[0]);
       Serial.print(","); 
@@ -115,6 +115,8 @@ void loop() {
       Serial.print(distance[2]);
       Serial.print(","); 
       Serial.print(distance[3]);
+
+      */
       Serial.println("");
     }
   }
