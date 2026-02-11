@@ -37,7 +37,7 @@ void loop() {
     // Sostituisci "NomeDispositivo" con il nome del tuo target per filtrare i dati
     if (peripheral.hasLocalName()) {
 #ifdef PRINT_DEBUG
-      Serial.println(peripheral.localName());
+ //     Serial.println(peripheral.localName());
 #endif
       if(peripheral.localName()=="POINT_00"){
         int rawRSSI = peripheral.rssi();
@@ -64,7 +64,7 @@ void loop() {
         Serial.println(" m");
 #endif
       }
-      if(peripheral.localName()=="POINT_02"){
+      if(peripheral.localName()=="POINT_10"){
         int rawRSSI = peripheral.rssi();
         rssiArray[2] = rawRSSI;
         filteredRSSI[2] = updateFilter(rawRSSI);
@@ -77,7 +77,7 @@ void loop() {
         Serial.println(" m");
 #endif
       }
-      if(peripheral.localName()=="POINT_03"){
+      if(peripheral.localName()=="POINT_11"){
         int rawRSSI = peripheral.rssi();
         rssiArray[3] = rawRSSI;
         filteredRSSI[3] = updateFilter(rawRSSI);
@@ -89,6 +89,8 @@ void loop() {
         Serial.println(" m");
 #endif
       }
+      /*
+
       Serial.print(rssiArray[0]);
       Serial.print(","); 
       Serial.print(rssiArray[1]);
@@ -96,7 +98,7 @@ void loop() {
       Serial.print(rssiArray[2]);
       Serial.print(","); 
       Serial.print(rssiArray[3]);
-     /*
+     
       Serial.print(","); 
       Serial.print(filteredRSSI[0]);
       Serial.print(","); 
@@ -108,6 +110,7 @@ void loop() {
 
 
       Serial.print(","); 
+      */
       Serial.print(distance[0]);
       Serial.print(","); 
       Serial.print(distance[1]);
@@ -116,7 +119,7 @@ void loop() {
       Serial.print(","); 
       Serial.print(distance[3]);
 
-      */
+      
       Serial.println("");
     }
   }
